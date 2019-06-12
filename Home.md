@@ -1,1 +1,1 @@
-Welcome to the Lite-Conversion wiki!
+Welcome to the Lite Conversion wiki!
