@@ -24,7 +24,7 @@ Use `Conversion.addCycle()` to add a Conversion Cycle recipe. It takes the follo
 ### addMultiRecipe
 
 Use `Conversion.addMultiRecipe()` to add a Conversion Recipe with multiple items in the input. It takes the following arguments:
-* `Map<String, Integer> inputs` - the items to be used as the inputs, and the number of that item to be added to the recipe. **The total of all the integers you pass to this function must be 8 or less**
+* `Map<String, String> inputs` - the items to be used as the inputs, and the number of that item to be added to the recipe. Make sure you pass the number in quotes (like `"4"`) **The total of all the numbers you pass to this function must be 8 or less**
 * `String output` - the item to be output
 * `int outCount` - the number of the output to be given
 
