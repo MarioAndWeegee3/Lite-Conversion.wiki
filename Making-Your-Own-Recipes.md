@@ -20,3 +20,12 @@ You only need to pass `input` and `output` when adding a recipe.
 Use `Conversion.addCycle()` to add a Conversion Cycle recipe. It takes the following arguments:
 * `int numItems` - the number of items in the cycle. **This number cannot be less than 1, and should match the number of items in the cycle**
 * `String[] inputs` - the items in the cycle. The recipes will loop through all the items in this list, and then back to the start. **The number of items in this list should match `numItems`**
+
+### addMultiRecipe
+
+Use `Conversion.addMultiRecipe()` to add a Conversion Recipe with multiple items in the input. It takes the following arguments:
+* `Map<String, Integer> inputs` - the items to be used as the inputs, and the number of that item to be added to the recipe. **The total of all the integers you pass to this function must be 8 or less**
+* `String output` - the item to be output
+* `int outCount` - the number of the output to be given
+
+All of the arguments are necessary.
