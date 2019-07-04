@@ -1,3 +1,4 @@
+NOTE: THIS SYSTEM DOES NOT WORK FOR VERSIONS 1.3.0 AND ABOVE
 You can make your own recipes using data packs. I made some handy tools you can use to make conversion recipes very quickly.
 
 ### The Script
