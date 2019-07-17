@@ -11,11 +11,9 @@
 | Diamond x2          | Emerald          |
 | Prismarine Crystals | Prismarine Shard |
 | *Iron Ingot x2      | Prismarine Shard |
-| Gravel              | Sandstone        |
 | Clay Ball x4        | Redstone x2      |
-| Redstone            | Obsidian         |
-| *#minecraft:logs    | Obsidian         |
-| *Glowstone Dust x8   | Blaze Rod       |
+| *#minecraft:logs x2 | Obsidian         |
+| *Glowstone Dust x8  | Blaze Rod        |
 
 Recipes not marked with a "*" are reversible, which means you can convert the listed output into the input. Recipes marked with a "#" use tags, which prevent them from being reversible.
 
@@ -26,11 +24,10 @@ These recipes are Cyclical, which means you can start with any element in the cy
 | Cycles                                                               |
 |----------------------------------------------------------------------|
 | Stone, Granite, Andesite, Diorite                                    |
+| Redstone, Obsidian                                                   |
+| Gravel, Sandstone                                                    |
 | Cobblestone, Sand, Dirt                                              |
-| Oak Log, Birch Log, Acacia Log, Dark Oak Log, Spruce Log, Jungle Log |
-| Stone, Granite, Andesite, Diorite                                    |
-| Cobblestone, Sand, Dirt                                              |
-| Oak Log, Birch Log, Acacia Log, Dark Oak Log, Spruce Log, Jungle Log |
+| Oak Log, Birch Log, Spruce Log, Dark Oak Log, Jungle Log, Acacia Log |
 
 The cycles listed above are in order.
 
