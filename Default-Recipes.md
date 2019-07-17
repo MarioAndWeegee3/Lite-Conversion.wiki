@@ -15,7 +15,7 @@
 | Clay Ball x4        | Redstone x2      |
 | Redstone            | Obsidian         |
 | *#minecraft:logs    | Obsidian         |
-| Glowstone Dust x8   | Blaze Rod        |
+| *Glowstone Dust x8   | Blaze Rod       |
 
 Recipes not marked with a "*" are reversible, which means you can convert the listed output into the input. Recipes marked with a "#" use tags, which prevent them from being reversible.
 
