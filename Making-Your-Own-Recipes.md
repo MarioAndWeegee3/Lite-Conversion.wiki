@@ -1,4 +1,4 @@
-NOTE: THIS SYSTEM DOES NOT WORK FOR VERSIONS OLDER THAN 1.5.0 OR FOR THE FORGE VERSION
+NOTE: THIS SYSTEM DOES NOT WORK FOR VERSIONS OLDER THAN 1.8.0 OR FOR THE FORGE VERSION
 
 You can make your own recipes using data packs. I made some handy tools you can use to make conversion recipes very quickly.
 
