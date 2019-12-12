@@ -4,7 +4,7 @@ You can make your own recipes using data packs. I made some handy tools you can 
 
 ### The Script
 
-Create a `.js` script in the data pack's `data/<namespace>/tweakers` folder. At the top of the script, add `var Conversion = Java.type("marioandweegee3.liteconversion.tweaker.ConversionTweaker")`. This will give you access to `addRecipe`, `addMultiRecipe`, and `addCycle`.
+Create a `.js` script in the data pack's `data/<namespace>/tweakers` folder. At the top of the script, add `var Conversion = libcd.require("liteconversion.tweaker.Conversion")`. This will give you access to `addRecipe`, `addMultiRecipe`, and `addCycle`.
 
 ### addRecipe
 
