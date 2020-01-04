@@ -8,7 +8,7 @@ Create a `.js` script in the data pack's `data/<namespace>/tweakers` folder. At 
 
 ### addRecipe
 
-Use `Conversion.INSTANCE.addRecipe()` to add a Standard Conversion recipe. It takes the following arguments:
+Use `Conversion.addRecipe()` to add a Standard Conversion recipe. It takes the following arguments:
 * `String input` - the Item/tag you want to be the input; in `namespace:item_name` or `#namespace:tag_name` form
 * `String output` - the Item you want to be the output; in `namespace:item_name` form
 * `int inCount` - the number of items in the input. For example, putting 2 in for this would make your recipe require 2 of the input item. **This number cannot be higher than 8.**
@@ -19,12 +19,12 @@ You only need to pass `input` and `output` when adding a recipe.
 
 ### addCycle
 
-Use `Conversion.INSTANCE.addCycle()` to add a Conversion Cycle recipe. It takes the following arguments:
+Use `Conversion.addCycle()` to add a Conversion Cycle recipe. It takes the following arguments:
 * `String[] inputs` - the items in the cycle. The recipes will loop through all the items in this list, and then back to the start. **The number of items in this list should match `numItems`**
 
 ### addMultiRecipe
 
-Use `Conversion.INSTANCE.addMultiRecipe()` to add a Conversion Recipe with multiple items in the input. It takes the following arguments:
+Use `Conversion.addMultiRecipe()` to add a Conversion Recipe with multiple items in the input. It takes the following arguments:
 * `Map<String, Integer> inputs` - the items to be used as the inputs, and the number of that item to be added to the recipe. **The total of all the numbers you pass to this function must be 8 or less**
 * You can also pass the inputs as a `String[]`; this will make every item have a count of 1.
 * `String output` - the item to be output
